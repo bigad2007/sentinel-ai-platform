@@ -145,16 +145,22 @@ sequenceDiagram
 
 ## 🗂️ 계획된 구조
 
+### 지금 저장소에 있는 것
+
 ```text
 sentinel-ai-platform/
-├── README.md
+├── README.md             # 이 문서 (목표 · 아키텍처 · 기능 정의)
 ├── docs/
 │   └── setup.md          # Docker / 로컬 개발 실행 가이드
 ├── .gitignore
 └── backend/
     └── .gitignore
+```
 
-# 아래는 설계상 예정된 구조 (아직 저장소에 없음)
+### 설계상 예정된 구조 (아직 저장소에 없음)
+
+```text
+sentinel-ai-platform/
 ├── backend/app/
 │   ├── main.py
 │   ├── api/routes/{logs,intelligence,analysis,alerts}.py
